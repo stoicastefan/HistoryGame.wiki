@@ -22,6 +22,6 @@ Open Git Bash on your computer (or any terminal if you're not on Windows).
 
 10. Click "Test" to ensure that the configuration works. If everything is set up correctly, you should see a success message.
 
-11. That's it! You should now be able to access your GitHub repositories from PyCharm using your SSH key.
+That's it! You should now be able to access your GitHub repositories from PyCharm using your SSH key.
 
 Resources: https://www.youtube.com/watch?v=s6KTbytdNgs&t=86s
