@@ -1,4 +1,4 @@
-# Using the SSH key
+## Using the SSH key in Pycharm
 This is a tutorial list that provides step-by-step instructions for generating and using SSH keys with GitHub and PyCharm. SSH keys are a secure way to authenticate with remote servers, and they can be used to securely access GitHub repositories from PyCharm. The tutorials in this list provide detailed instructions for generating an SSH key using Git Bash or GitHub's website, and then using the key to access GitHub repositories from PyCharm. Whether you are new to using SSH keys or are looking to set up SSH key authentication for the first time, these tutorials will guide you through the process.
 Open Git Bash on your computer (or any terminal if you're not on Windows).
 
