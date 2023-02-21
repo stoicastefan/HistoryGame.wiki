@@ -1,6 +1,9 @@
 # Game outline
 DE COMPLETAT.............!!!!!
 
+# Using AI technology in the game
+To enhance the player's experience, the Time Seekers team has integrated the use of AI technology into their game development process. One particular area where AI has proven useful is in generating text and images for the game. With the help of natural language processing (NLP) algorithms, the team can generate historically accurate and engaging descriptions of characters, events, and locations in the game. Additionally, AI-based image generation tools have allowed the team to create stunning visuals that accurately reflect the time period in which the game takes place.
+
 # From Backlog to Development
 The team will use periodic iterations and distribute their work on two sprints where each sprint runs across three work days. The team will meet on a daily basis to update each other and plan the next steps. The progress is documented both on Wiki GitHub and Trello.
 
