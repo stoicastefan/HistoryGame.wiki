@@ -1,4 +1,5 @@
-       ** <!-- Define an empty array 'hints' and set the variable 'index' to 0 -->**
+```python       
+** <!-- Define an empty array 'hints' and set the variable 'index' to 0 -->**
         `var hints = [], index = 0;`
 
         {% for hint in hints %}
@@ -39,3 +40,4 @@ function submitAnswer(){
     **<!-- Redirect to the 'submit_guess' route with the user's answer, the correct answer, and the 'index' variable as parameters -->**
     window.location.assign("/submit_guess/" + yourAnswer + "/" + correct_answer + "/" + index)
 }`Code bitsCode bits`
+```
