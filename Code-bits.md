@@ -6,31 +6,32 @@ Whether you're a developer looking to add unique content to your app, or simply 
 In this guide, we will walk you through the steps of obtaining the API key and integrating it into your code to generate the historical events.
 
 ```python
-import openai
-
+import openai  # Importing the OpenAI package
 
 class OpenaiApi:
     def __init__(self):
-        pass
+        pass  # An empty constructor
 
+    # A method for requesting an answer from OpenAI's API
     def request_answer_openai(self, prompt, temperature, tokens):
-        openai.api_key = ""
+        openai.api_key = ""  # Set your OpenAI API key here
         response = openai.Completion.create(
-            engine="text-davinci-003",
-            prompt=prompt,
-            temperature=temperature,
-            max_tokens=tokens,
-            best_of=1
+            engine="text-davinci-003",  # Choose the model to use
+            prompt=prompt,  # The prompt is the text to generate from
+            temperature=temperature,  # The temperature affects the randomness of the generated text
+            max_tokens=tokens,  # The maximum length of the generated text
+            best_of=1  # How many completions to generate and rank
         )
 
-        return response.choices[0].text.strip()
+        return response.choices[0].text.strip()  # Return the top ranked response
 
+    # A method for generating a list of answers from OpenAI's API
     def get_a_list_of_answers(self, prompt, temperature, tokens):
-        response_as_top = self.request_answer_openai(prompt, temperature, tokens)
+        response_as_top = self.request_answer_openai(prompt, temperature, tokens)  # Get the top ranked response
 
-        list_of_answers = response_as_top.split("\n")
+        list_of_answers = response_as_top.split("\n")  # Split the response by line breaks to create a list
 
-        return list_of_answers
+        return list_of_answers  # Return the list of answers
 ```
 
 ## Hint System for the Guessing Game
