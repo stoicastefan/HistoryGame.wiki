@@ -1,4 +1,4 @@
-## Hint System 
+## Hint System for the Guessing Game
 For this documentation page, we've chosen to focus on a section of code that we found particularly interesting and challenging. After reviewing the codebase, we settled on this snippet.
 
 Some people might have difficulty with this code because it uses a mix of HTML and JavaScript syntax, which can be confusing if you are not familiar with both languages. Additionally, the use of loops and conditional statements might be challenging for beginners. Another challenge could be understanding the purpose of each section of the code and how they all work together to implement the hint system.
