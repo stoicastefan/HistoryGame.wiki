@@ -3,7 +3,7 @@ For this documentation page, we've chosen to focus on a section of code that we 
 
 Some people might have difficulty with this code because it uses a mix of HTML, Flask and JavaScript syntax, which can be confusing if you are not familiar with these languages. Additionally, the use of loops and conditional statements might be challenging for beginners. Another challenge could be understanding the purpose of each section of the code and how they all work together to implement the hint system.
 
-This code is a mix of HTML and JavaScript that is designed to implement a hint system for a guessing game. The code initializes an empty array called "hints" and sets the variable "index" to 0. It then uses a loop to iterate through a list of hints and adds them to the "hints" array as strings. The correct answer is displayed on the page without the first three characters, and there is a function called "getAnotherHint" that will display additional hints when clicked. Finally, there is a function called "submitAnswer" that will submit the user's answer and redirect to a new page.
+This code is a mix of HTML and JavaScript that is designed to implement a hint system for a guessing game. The code initializes an empty array called "hints" and sets the variable "index" to 0. It then uses a loop to iterate through a list of hints and adds them to the "hints" array as strings. The  function called "getAnotherHint" will display additional hints when clicked. Finally, there is a function called "submitAnswer" that will submit the user's answer and redirect to a new page.
 
 ```python       
 # Define an empty array 'hints' and set the variable 'index' to 0
