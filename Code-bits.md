@@ -1,4 +1,10 @@
 ## Using the API key for ChatGPT
+Here is a guide for using ChatGPT API key to generate random historical events for a guessing game. ChatGPT is a powerful language model that can generate human-like text based on a given prompt. By using its API key, we can leverage its capabilities to generate interesting and challenging historical events for our guessing game.
+
+Whether you're a developer looking to add unique content to your app, or simply someone looking for a new way to engage with language models, using ChatGPT's API key to generate random prompts can provide endless possibilities.
+
+In this guide, we will walk you through the steps of obtaining the API key and integrating it into your code to generate the historical events.
+
 ```python
 import openai
 
