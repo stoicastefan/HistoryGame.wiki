@@ -10,9 +10,9 @@ With its engaging and informative gameplay, HistoryGame is a great way to test y
 ## Using AI technology in the game
 To enhance the player's experience, the Time Seekers team has integrated the use of AI technology into their game development process. One particular area where AI has proven useful is in generating text and images for the game. With the help of natural language processing (NLP) algorithms, the team can generate historically accurate and engaging descriptions of characters, events, and locations in the game. Additionally, AI-based image generation tools have allowed the team to create stunning visuals that accurately reflect the time period in which the game takes place.
 
-# Snippet from an AI generated i
+# Snippet from an AI generated image and historical event
 ![Image20230228192212](https://user-images.githubusercontent.com/117722524/221930483-28b89886-7d15-4874-8463-74a78aa73b33.png)
-mage and historical event
+
 
 
 ## From Backlog to Development
