@@ -10,7 +10,7 @@ To begin playing HistoryGame, the player opens a window where they can select th
 ![Image20230228191305](https://user-images.githubusercontent.com/117722524/221931963-c0de58e5-1f30-48fd-8976-59a7aa7939e8.png)
 
 
-
+## The guessing game
 The player can then choose to either use their knowledge of history to guess which event the image represents, or they can ask for a hint to help them narrow down their choices. Each player is allowed up to five hints to aid them in their decision-making process.
 
 Once the player has made their selection, they can submit their answer and find out if they were correct. Then you have the option to move on to a new round, where the player is presented with a new set of events and unique images to choose from.
