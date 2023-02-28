@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 ## From Backlog to Development
 The team will use periodic iterations and distribute their work on two sprints where each sprint runs across three work days. The team will meet on a daily basis to update each other and plan the next steps. The progress is documented both on Wiki GitHub and Trello.
 
